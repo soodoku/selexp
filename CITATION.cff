@@ -1,0 +1,26 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: Don't Expose Yourself: Discretionary Exposure to Political Information"
+authors:
+  - given-names: "Gaurav"
+    family-names: "Sood"
+  - given-names: "Yphtach"
+    family-names: "Lelkes"
+repository-code: "https://github.com/soodoku/selexp"
+url: "https://gsood.com/research/don-t-expose-yourself-discretionary-exposure-to-political-information/"
+preferred-citation:
+  type: encyclopedia
+  title: "Don't Expose Yourself: Discretionary Exposure to Political Information"
+  authors:
+    - given-names: "Gaurav"
+      family-names: "Sood"
+    - given-names: "Yphtach"
+      family-names: "Lelkes"
+  collection-title: "Oxford Research Encyclopedia of Politics"
+  publisher:
+    name: "Oxford University Press"
+  year: 2018
+  doi: "10.1093/acrefore/9780190228637.013.39"
+  url: "https://doi.org/10.1093/acrefore/9780190228637.013.39"
